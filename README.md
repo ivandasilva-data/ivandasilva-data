@@ -15,15 +15,19 @@ Interested in blockchain analytics, decentralized finance, user retention, and d
 2. **[Morpho Blue (Ethereum) — DeFi Lending & Historical Liquidation Analysis](https://github.com/ivandasilva-data/morpho-blue-defi-lending-risk-analysis)**
    * **Stack:** `DuneSQL` · `Dune Analytics` · `Smart Contract Events`
    * **Impact:** Analyzed **$382.71B in cumulative deposit flows** and **$43.61B in cumulative borrow flows** across 1,579 Morpho Blue markets, identifying major historical liquidation episodes in April 2024 ($28.99M seized) and August 2024 ($29.61M seized).
-   * **Dashboard:** [Explore the interactive Dune Analytics dashboard](https://dune.com/ivan_data/morpho-blue-ethereum-defi-lending-and-liquidation-risk-analysis)
+   * **Dashboard:** [Explore the interactive Dune Analytics dashboard](https://github.com/ivandasilva-data/layer2-defi-cohort-retention-analysis/tree/main)
+
+3. **[Aerodrome Finance (Base L2) — Address Retention, Cohort Analysis & Behavioral Segmentation](https://github.com)**
+   * **Stack:** `DuneSQL` · `Power BI (DAX)` · `Base L2` · `DEX Analytics`
+   * **Impact:** Evaluated **5.01M unique initiating addresses (`tx_from`)**, **356.58M unique transactions (`tx_hash`)**, and **$446.20B in estimated deduplicated volume** on Base's leading DEX, uncovering a **20.61% unweighted average Month-1 retention rate** and an extreme Pareto distribution where **3.84% of High-Frequency addresses (`>50 txs`) drive 97.31% of total volume ($434.19B)**.
 
 ---
 
 ### Core Technical Stack
-* **Querying & Data Warehousing:** SQL (CTEs, Window Functions, Approximate Quantiles), DuneSQL (Trino), DuckDB, Google BigQuery
+* **Querying & Databases:** SQL (CTEs, Window Functions, Cohort Analysis, Approximate Quantiles), DuneSQL (Trino), DuckDB
 * **Programming & Analysis:** Python (Pandas, Matplotlib), Out-of-Core Parquet Processing
-* **BI & Data Visualization:** Power BI, Dune Analytics Dashboards
-* **Blockchain & DeFi:** Ethereum, ERC-20 Token Standards, Smart Contract Event Analysis, Etherscan
+* **BI & Data Visualization:** Power BI (DAX, Conditional Heatmaps), Dune Analytics Dashboards
+* **Blockchain & DeFi:** Ethereum, Base L2, ERC-20 Token Standards, Smart Contract Event Analysis, Etherscan
 
 ---
 
