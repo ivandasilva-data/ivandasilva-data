@@ -17,7 +17,7 @@ Interested in blockchain analytics, decentralized finance, user retention, and d
    * **Impact:** Analyzed **$382.71B in cumulative deposit flows** and **$43.61B in cumulative borrow flows** across 1,579 Morpho Blue markets, identifying major historical liquidation episodes in April 2024 ($28.99M seized) and August 2024 ($29.61M seized).
    * **Dashboard:** [Explore the interactive Dune Analytics dashboard](https://github.com/ivandasilva-data/layer2-defi-cohort-retention-analysis)
 
-3. **[Aerodrome Finance (Base L2) — Address Retention, Cohort Analysis & Behavioral Segmentation](https://github.com)**
+3. **[Aerodrome Finance (Base L2) — Address Retention, Cohort Analysis & Behavioral Segmentation](https://github.com/ivandasilva-data/layer2-defi-cohort-retention-analysis)**
    * **Stack:** `DuneSQL` · `Power BI (DAX)` · `Base L2` · `DEX Analytics`
    * **Impact:** Evaluated **5.01M unique initiating addresses (`tx_from`)**, **356.58M unique transactions (`tx_hash`)**, and **$446.20B in estimated deduplicated volume** on Base's leading DEX, uncovering a **20.61% unweighted average Month-1 retention rate** and an extreme Pareto distribution where **3.84% of High-Frequency addresses (`>50 txs`) drive 97.31% of total volume ($434.19B)**.
 
