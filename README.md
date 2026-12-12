@@ -21,6 +21,11 @@ Interested in blockchain analytics, decentralized finance, user retention, and d
    * **Stack:** `DuneSQL` · `Power BI (DAX)` · `Base L2` · `DEX Analytics`
    * **Impact:** Evaluated **5.01M unique initiating addresses (`tx_from`)**, **356.58M unique transactions (`tx_hash`)**, and **$446.20B in estimated deduplicated volume** on Base's leading DEX, uncovering a **20.61% unweighted average Month-1 retention rate** and an extreme Pareto distribution where **3.84% of High-Frequency addresses (`>50 unique transactions`) account for 97.31% of total volume ($434.19B)**.
 
+4. **[Uniswap DAO — On-Chain Governance Participation & Voting Power Concentration](https://github.com)**
+   * **Stack:** `DuneSQL` · `Dune Analytics` · `DAO Governance`
+   * **Impact:** Analyzed **105 on-chain governance proposals** (Aug 2021 – Dec 2026), finding a **70.48% execution rate** constrained by a 40M UNI quorum threshold, an average **Nakamoto Coefficient of 5** (tightening to **2–3** in 2026), and **43.68% average Top-3 voter concentration**.
+   * **Dashboard:** [Explore the interactive Uniswap DAO Governance dashboard](https://dune.com)
+
 ---
 
 ### Core Technical Stack
